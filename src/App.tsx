@@ -8,6 +8,7 @@ import SunbawnPage from './pages/sunbawn/sunbawnPage';
 import DisplayHomePage from './pages/HomePage';
 import NavBar from './components/NavBar/NavBar';
 import IdorPage from './pages/idor/IdorPage';
+import ModelViewer from './components/ModelViewer/ModelViewer';
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
         <>
             <NavBar/>
             <main tabIndex={0} id="testFocMe">
+                <ModelViewer/>
                 <Routes>
                     <Route index element={<DisplayHomePage/>}/>
                     <Route path='/mora-goddess/*' element={<MoraPage/>}/>
