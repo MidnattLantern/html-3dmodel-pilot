@@ -5,7 +5,7 @@ import svgr from "vite-plugin-svgr";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/divinesofidoria/',
+  base: '/html-3dmodel-pilot/',
   plugins: [react(), svgr()],
   resolve: {
     alias: {
